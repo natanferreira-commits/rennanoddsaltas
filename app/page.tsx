@@ -1,6 +1,5 @@
 export default function Page() {
-  // TODO: trocar pelo link real do bot/grupo do Rennan quando o Natan mandar
-  const grupoLink = "https://t.me/+PLACEHOLDER";
+  const grupoLink = "https://t.me/rennanbragancabot?start=6a6a5291e7be17066e0968d6";
 
   return (
     <main className="min-h-screen w-full flex flex-col hero-bg">
